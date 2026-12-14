@@ -1,3 +1,6 @@
+> [!IMPORTANT]
+> Moved to [`open-agent-kernel/terraform-azurerm-ak-containerized`](https://github.com/open-agent-kernel/terraform-azurerm-ak-containerized); registry source `open-agent-kernel/ak-containerized/azurerm`. This repository is archived and gets no new versions.
+
 # Open Agent Kernel - Azure Containerized Module
 
 A comprehensive Terraform module for deploying containerized applications on Azure using Container Apps, with API Management (APIM), and optional Redis or Cosmos DB integration.
